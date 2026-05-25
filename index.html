@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mathew | Graphic Designer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+overflow-x:hidden;
+}
+
+/* background glow */
+.bg{
+position:fixed;
+width:500px;
+height:500px;
+background:#00ff88;
+filter:blur(180px);
+opacity:.12;
+top:-200px;
+left:-200px;
+z-index:-1;
+}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:sticky;
+top:0;
+background:rgba(0,0,0,.6);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.logo{
+font-size:1.8rem;
+font-weight:800;
+color:#00ff88;
+}
+
+nav{
+display:flex;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:clamp(2.8rem,8vw,5.5rem);
+line-height:1;
+}
+
+.hero span{
+color:#00ff88;
+}
+
+.hero p{
+max-width:700px;
+margin:20px auto;
+opacity:.8;
+line-height:1.7;
+}
+
+.btns{
+display:flex;
+gap:15px;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.btn{
+padding:14px 28px;
+border-radius:40px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.primary{
+background:#00ff88;
+color:black;
+}
+
+.secondary{
+border:2px solid #00ff88;
+color:#00ff88;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+/* SECTIONS */
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:2.2rem;
+margin-bottom:40px;
+}
+
+/* ABOUT */
+.about{
+max-width:800px;
+margin:auto;
+text-align:center;
+opacity:.85;
+line-height:1.8;
+}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#00ff88;
+margin-bottom:10px;
+}
+
+/* PORTFOLIO */
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+
+.project{
+height:200px;
+border-radius:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:700;
+background:linear-gradient(135deg,#00ff88,#00aaff);
+color:black;
+transition:.3s;
+}
+
+.project:hover{
+transform:scale(1.05);
+}
+
+/* CONTACT */
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:inline-block;
+margin-top:20px;
+padding:14px 28px;
+background:#00ff88;
+color:black;
+text-decoration:none;
+border-radius:40px;
+font-weight:700;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:30px;
+opacity:.6;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+nav{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+.hero{
+padding-top:140px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<header>
+<div class="logo">MATHEW</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#work">Work</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Mathew <br><span>Graphic Designer</span></h1>
+
+<p>
+I create modern logos, branding systems,
+social media designs, flyers and visual identities
+that help brands stand out.
+</p>
+
+<div class="btns">
+<a href="#work" class="btn primary">View Work</a>
+<a href="#contact" class="btn secondary">Hire Me</a>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+
+<div class="about">
+I am Mathew, a passionate graphic designer focused on
+branding, logo creation, and digital visuals that
+help businesses grow and look professional.
+</div>
+</section>
+
+<section id="services">
+<h2 class="title">Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Logo Design</h3>
+<p>Clean and modern logos for brands.</p>
+</div>
+
+<div class="card">
+<h3>Brand Identity</h3>
+<p>Complete visual branding systems.</p>
+</div>
+
+<div class="card">
+<h3>Social Media</h3>
+<p>Eye-catching social media designs.</p>
+</div>
+
+<div class="card">
+<h3>Flyers & Posters</h3>
+<p>Marketing designs that convert.</p>
+</div>
+
+</div>
+</section>
+
+<section id="work">
+<h2 class="title">Portfolio</h2>
+
+<div class="portfolio">
+
+<div class="project">Logo Project</div>
+<div class="project">Brand Design</div>
+<div class="project">Flyer Design</div>
+<div class="project">Social Media Pack</div>
+<div class="project">Poster Design</div>
+<div class="project">Business Identity</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+
+<p>Let’s work together on your next project.</p>
+
+<!-- WhatsApp NUMBER ADDED -->
+<a href="https://wa.me/2349046040727" target="_blank">
+Chat on WhatsApp
+</a>
+
+</div>
+</section>
+
+<footer>
+© 2026 Mathew Graphic Designer
+</footer>
+
+</body>
+</html>
